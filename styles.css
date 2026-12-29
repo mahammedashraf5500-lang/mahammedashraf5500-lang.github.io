@@ -119,6 +119,24 @@ body { background: #dcecdd; }
     background: rgba(47, 107, 79, 0.1); color: var(--ma-green); font-weight: 600;
 }
 
+/* Experience */
+.ma-exp { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.ma-exp-item {
+    display: flex; align-items: center; gap: 14px;
+    padding-bottom: 16px; border-bottom: 1px solid rgba(23, 37, 28, 0.09);
+}
+.ma-exp-item:last-child { border-bottom: 0; padding-bottom: 0; }
+.ma-exp-logo {
+    flex: none; width: 44px; height: 44px; border-radius: 12px;
+    display: grid; place-items: center; background: #ffffff;
+    box-shadow: 0 8px 18px -12px rgba(23, 37, 28, 0.55), inset 0 0 0 1px rgba(23, 37, 28, 0.06);
+}
+.ma-exp-logo img { display: block; width: 26px; height: auto; }
+.ma-exp-body { display: grid; gap: 3px; }
+.ma-exp-role { font-size: 14.5px; font-weight: 600; color: var(--ma-ink); }
+.ma-exp-org { font-size: 13px; color: var(--ma-ink-2); }
+.ma-exp-when { font-size: 12.5px; color: var(--ma-ink-2); letter-spacing: 0.02em; }
+
 /* Education */
 .ma-edu { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
 .ma-edu li { display: grid; gap: 3px; padding-bottom: 14px; border-bottom: 1px solid rgba(23, 37, 28, 0.09); }
