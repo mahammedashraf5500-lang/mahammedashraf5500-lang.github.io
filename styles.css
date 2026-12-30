@@ -399,3 +399,38 @@ body { background: #dcecdd; }
 
 /* Portrait avatar */
 .ma-avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+
+/* Wide desktop layout: photo left, text right, cards in two columns.
+   Everything here is above 900px only, so the phone layout is untouched. */
+@media (min-width: 900px) {
+    .ma-wrap { max-width: 1080px; }
+    .ma-page { padding: 56px 40px 64px; }
+
+    .ma-hero {
+        display: grid;
+        grid-template-columns: minmax(0, 320px) minmax(0, 1fr);
+        align-items: center;
+        column-gap: 56px;
+        text-align: left;
+        padding: 10px 4px 6px;
+    }
+    .ma-avatar {
+        grid-column: 1; grid-row: 1 / span 4;
+        width: 300px; height: 300px; margin: 0; justify-self: start;
+    }
+    .ma-name, .ma-role, .ma-tagline, .ma-socials { grid-column: 2; }
+    .ma-name { font-size: 62px; margin-bottom: 16px; }
+    .ma-role { margin-bottom: 14px; }
+    .ma-tagline { margin: 0; max-width: 44ch; font-size: 16px; }
+    .ma-socials { justify-content: flex-start; margin: 28px 0 0; }
+
+    .ma-home { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 20px; margin-top: 34px; }
+    .ma-home > .is-wide, .ma-home > .ma-contact { grid-column: 1 / -1; }
+    .ma-home .ma-work-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; align-items: start; }
+}
+
+@media (min-width: 900px) and (max-width: 1099px) {
+    .ma-hero { grid-template-columns: minmax(0, 240px) minmax(0, 1fr); column-gap: 40px; }
+    .ma-avatar { width: 240px; height: 240px; }
+    .ma-name { font-size: 52px; }
+}
