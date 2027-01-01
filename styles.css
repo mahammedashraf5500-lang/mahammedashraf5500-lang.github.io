@@ -448,3 +448,13 @@ body { background: #dcecdd; }
 @media (min-width: 900px) and (max-width: 1099px) {
     .ma-avatar { width: 240px; height: 288px; }
 }
+
+/* Selected work: the lead project takes the full page width but keeps the height
+   it had inside the two-column grid. The two that follow share one row and
+   stack on the phone. */
+.ma-work.is-lead { grid-column: 1 / -1; }
+.ma-work.is-lead .ma-work-line { max-width: 78ch; }
+@media (min-width: 768px) {
+    .ma-work.is-lead .ma-work-media { aspect-ratio: auto; height: 340px; }
+    .ma-work.is-lead .ma-work-media img { object-position: center; }
+}
